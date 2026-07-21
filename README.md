@@ -63,7 +63,7 @@ Whether you're prototyping on a breadboard, running a standalone ESP32 sensor no
 |-----------|-------|
 | Dimensions | 56 × 40 mm |
 | Mounting | M4 screws/nuts (2 holes) |
-| Weight | *(with battery)* |
+| Weight | 42 g |
 | Battery connector | Onboard, matched to included cell |
 
 ---
