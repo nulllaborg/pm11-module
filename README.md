@@ -291,7 +291,7 @@ NULLLAB PM11 is open hardware. Design files are free to use for personal, educat
 ## Support
 
 - 📧 **Email:** [support@null-lab.com](mailto:support@null-lab.com)
-- 💬 **WeChat:** `null-lab`
+- 💬 **WeChat:** `+86 18898442841`
 
 ---
 
