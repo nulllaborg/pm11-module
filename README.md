@@ -28,16 +28,16 @@ Whether you're prototyping on a breadboard, running a standalone ESP32 sensor no
 
 ## Features
 
-- 🔋 **Built-in 1200mAh LiPo** — no external battery needed, pre-wired and ready to go
-- ⚡ **Three output rails** — 5V/1.2A, 3.3V/800mA, and direct battery (3.7–4.2V), 2A total
-- 🔌 **USB-C charging** — C-to-C and A-to-C cables both supported, 1.2A max charge current
-- 📊 **Real-time battery gauge** — 4 LEDs show 25/50/75/100% while the module is running
-- 🛡️ **Multiple protection circuits** — overcharge, reverse-polarity, and overload protection
-- 🧱 **LEGO-compatible bottom case** — snaps directly onto LEGO baseplates
-- 📐 **Compact & mountable** — 56×40mm with M4 screw holes
-- ⚙️ **~90% conversion efficiency**
-- 🔌 **JST PH2.0 battery output** — standard connector for motors, servos, or external peripherals
-- 📦 **3D & 2D CAD files included** — STEP, WRL, DXF, and PDF for enclosure design
+- **Built-in 1200mAh LiPo** — no external battery needed, pre-wired and ready to go
+- **Three output rails** — 5V/1.2A, 3.3V/800mA, and direct battery (3.7–4.2V), 2A total
+- **USB-C charging** — C-to-C and A-to-C cables both supported, 1.2A max charge current
+- **Real-time battery gauge** — 4 LEDs show 25/50/75/100% while the module is running
+- **Multiple protection circuits** — overcharge, reverse-polarity, and overload protection
+- **LEGO-compatible bottom case** — snaps directly onto LEGO baseplates
+- **Compact & mountable** — 56×40mm with M4 screw holes
+- **~90% conversion efficiency**
+- **JST PH2.0 battery output** — standard connector for motors, servos, or external peripherals
+- **3D & 2D CAD files included** — STEP, WRL, DXF, and PDF for enclosure design
 
 ---
 
@@ -74,16 +74,16 @@ Whether you're prototyping on a breadboard, running a standalone ESP32 sensor no
   <img src="images/pm11-pinout.png" alt="PM11 Pinout Diagram" width="600"/>
 </p>
 
-| # | Interface | Purpose | Notes |
-|---|-----------|---------|-------|
-| ① | **USB Type-C** | 5V charge input | C-to-C and A-to-C both supported |
-| ② | **USB-A female** | 5V output | For powering USB devices directly |
-| ③ | **Slide switch** | Master power | OFF: battery fully disconnected, no charging. USB input still powers outputs directly when plugged in (pass-through). ON: battery connected, can charge via USB-C |
-| ④ | **4× LED gauge** | Battery level & status | 25% / 50% / 75% / 100%. Lit when module has power (USB or battery) |
-| ⑤ | **5V header** (2-pin) | 5V regulated output | Max 1.2A, shared with USB-A port |
-| ⑥ | **3.3V header** (2-pin) | 3.3V regulated output | Max 800mA |
-| ⑦ | **BAT header** (2-pin) | Battery direct output | 3.7–4.2V, unregulated |
-| ⑧ | **JST PH2.0** (2-pin) | Battery direct output | Standard 2.0mm pitch; mates with common JST PH2.0 cables |
+| Interface | Purpose | Notes |
+|-----------|---------|-------|
+| **USB Type-C** | 5V charge input | C-to-C and A-to-C both supported |
+| **USB-A female** | 5V output | For powering USB devices directly |
+| **Slide switch** | Master power | OFF: battery fully disconnected, no charging. USB input still powers outputs directly when plugged in (pass-through). ON: battery connected, can charge via USB-C |
+| **4× LED gauge** | Battery level & status | 25% / 50% / 75% / 100%. Lit when module has power (USB or battery) |
+| **5V header** (2-pin) | 5V regulated output | Max 1.2A, shared with USB-A port |
+| **3.3V header** (2-pin) | 3.3V regulated output | Max 800mA |
+| **BAT header** (2-pin) | Battery direct output | 3.7–4.2V, unregulated |
+| **JST PH2.0** (2-pin) | Battery direct output | Standard 2.0mm pitch; mates with common JST PH2.0 cables |
 
 ---
 
@@ -290,8 +290,8 @@ NULLLAB PM11 is open hardware. Design files are free to use for personal, educat
 
 ## Support
 
-- 📧 **Email:** [support@null-lab.com](mailto:support@null-lab.com)
-- 💬 **WeChat:** `+86 18898442841`
+- **Email:** [support@null-lab.com](mailto:support@null-lab.com)
+- **WeChat:** `+86 18898442841`
 
 ---
 
