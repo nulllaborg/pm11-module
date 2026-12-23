@@ -276,19 +276,8 @@ The module measures **56 × 40 mm** with two M4 mounting holes. CAD files are av
 
 ---
 
-## License
-
-NULLLAB PM11 is open hardware. Design files are free to use for personal, educational, and commercial purposes. Build, modify, and integrate — no permission needed.
-
----
-
 ## Support
 
 - **Email:** [support@null-lab.com](mailto:support@null-lab.com)
-- **WeChat:** `+86 18898442841`
 
 ---
-
-<p align="center">
-  <em>Happy making! 🔧</em>
-</p>
