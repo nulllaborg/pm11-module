@@ -22,8 +22,6 @@
 
 The NULLLAB PM11 combines a 1200mAh rechargeable lithium battery, a boost converter, and a 3.3V regulator on a single board. Charge it over USB-C, then power your project from three independent output rails. Four onboard LEDs give you a real-time battery gauge at a glance.
 
-Whether you're prototyping on a breadboard, running a standalone ESP32 sensor node, or building a LEGO-compatible robotics project — the PM11 gives you clean, portable power without a mess of separate modules.
-
 ---
 
 ## Features
@@ -33,7 +31,6 @@ Whether you're prototyping on a breadboard, running a standalone ESP32 sensor no
 - **USB-C charging** — C-to-C and A-to-C cables both supported, 1.2A max charge current
 - **Real-time battery gauge** — 4 LEDs show 25/50/75/100% while the module is running
 - **Multiple protection circuits** — overcharge, reverse-polarity, and overload protection
-- **LEGO-compatible bottom case** — snaps directly onto LEGO baseplates
 - **Compact & mountable** — 56×40mm with M4 screw holes
 - **~90% conversion efficiency**
 - **JST PH2.0 battery output** — standard connector for motors, servos, or external peripherals
@@ -252,9 +249,6 @@ The module measures **56 × 40 mm** with two M4 mounting holes. CAD files are av
 | [`design-files/3d/PM11.wrl`](design-files/3d/PM11.wrl) | VRML | KiCad, EDA viewers, lightweight 3D preview |
 
 > 📂 All CAD files are in the [`design-files/`](design-files/) folder — no ZIP download needed.
-
-### LEGO Compatibility
-The included bottom case has LEGO-compatible stud recesses on the underside. Snap the PM11 directly onto any LEGO baseplate or Technic frame for rapid mechanical prototyping.
 
 ---
 
